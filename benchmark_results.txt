@@ -1,0 +1,5 @@
+=== HPC Optimization Benchmark Results ===
+Matrix Size: 500x500
+Naive Time: 65.4078 seconds
+Optimized Time: 0.0161 seconds
+Speedup: 4071.84x
